@@ -1,0 +1,33 @@
+name: CraftWarPractice
+version: '1.3.11'
+main: com.craftwar.practice.CraftWarPractice
+api-version: '1.21'
+author: SquackS Studio
+description: Sistema avanzado de Practice PvP con bots inteligentes
+softdepend: [Citizens]
+commands:
+  practice:
+    description: Comando principal de CraftWarPractice
+    aliases: [prac]
+    usage: /practice help
+permissions:
+  craftwarpractice.play:
+    description: Jugar, usar la cola, bots, parties, menús y estadísticas
+    default: true
+  craftwarpractice.spectate:
+    description: Espectar partidas
+    default: true
+  craftwarpractice.famous:
+    description: Elegir entre jugar o espectear antes de que empiece cada partida
+    default: false
+  craftwarpractice.mod:
+    description: Herramientas de moderación (terminar partidas, ver logs)
+    default: op
+  craftwarpractice.admin:
+    description: Administración (arenas, lobby, modalidades, temporadas, reload)
+    default: op
+    children:
+      craftwarpractice.mod: true
+  craftwarpractice.bypass:
+    description: Usar cualquier comando dentro de una partida
+    default: op

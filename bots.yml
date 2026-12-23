@@ -1,0 +1,129 @@
+# ============================================================
+#  Bots: niveles de habilidad y nombres/personalidades
+#  La dificultad se define SOLO con estos parámetros (nunca con ventajas imposibles).
+#  reaction-ms: retraso con el que el bot "ve" al rival | cps: ataques por segundo
+#  accuracy: probabilidad de acertar | reach: alcance (máx. 3.0)
+#  combo-chance: probabilidad de mantener la presión tras golpear
+#  strafe-chance / strafe-change-ms: frecuencia de strafe | wtap / sprint-reset: resets tras golpear
+#  knockback-control: probabilidad de recuperarse del knockback (contraataque rápido)
+#  mistake: % de probabilidad por segundo de dudar | heal-threshold: % de vida para curarse
+#  adapt: adaptación al estilo del rival | crit: probabilidad base de crítico
+# ============================================================
+levels:
+  1:
+    name: Principiante
+    color: green
+    reaction-ms: [450, 800]
+    accuracy: 0.40
+    cps: [2, 4]
+    reach: 2.6
+    combo-chance: 0.15
+    strafe-chance: 0.05
+    strafe-change-ms: [1500, 3000]
+    wtap: 0.0
+    sprint-reset: 0.0
+    knockback-control: 0.0
+    mistake: 12
+    heal-threshold: 0.0
+    speed: 0.80
+    jump: 0.08
+    adapt: 0.0
+    crit: 0.02
+  2:
+    name: Novato
+    color: yellow
+    reaction-ms: [350, 600]
+    accuracy: 0.55
+    cps: [3, 5]
+    reach: 2.8
+    combo-chance: 0.30
+    strafe-chance: 0.20
+    strafe-change-ms: [1200, 2500]
+    wtap: 0.10
+    sprint-reset: 0.0
+    knockback-control: 0.05
+    mistake: 8
+    heal-threshold: 0.25
+    speed: 0.90
+    jump: 0.16
+    adapt: 0.0
+    crit: 0.05
+  3:
+    name: Veterano
+    color: gold
+    reaction-ms: [250, 420]
+    accuracy: 0.68
+    cps: [4, 6]
+    reach: 2.9
+    combo-chance: 0.50
+    strafe-chance: 0.40
+    strafe-change-ms: [900, 1800]
+    wtap: 0.35
+    sprint-reset: 0.20
+    knockback-control: 0.25
+    mistake: 4
+    heal-threshold: 0.30
+    speed: 0.95
+    jump: 0.26
+    adapt: 0.20
+    crit: 0.10
+  4:
+    name: Profesional
+    color: red
+    reaction-ms: [170, 300]
+    accuracy: 0.80
+    cps: [5, 7]
+    reach: 3.0
+    combo-chance: 0.65
+    strafe-chance: 0.60
+    strafe-change-ms: [600, 1400]
+    wtap: 0.60
+    sprint-reset: 0.50
+    knockback-control: 0.55
+    mistake: 1.5
+    heal-threshold: 0.35
+    speed: 1.00
+    jump: 0.36
+    adapt: 0.40
+    crit: 0.20
+  5:
+    name: Leyenda
+    color: dark_red
+    reaction-ms: [110, 210]
+    accuracy: 0.90
+    cps: [6, 8]
+    reach: 3.0
+    combo-chance: 0.80
+    strafe-chance: 0.75
+    strafe-change-ms: [300, 1000]
+    wtap: 0.80
+    sprint-reset: 0.75
+    knockback-control: 0.80
+    mistake: 0.5
+    heal-threshold: 0.40
+    speed: 1.02
+    jump: 0.46
+    adapt: 0.80
+    crit: 0.30
+
+# Nombres de bots y su personalidad de combate:
+# AGGRESSIVE (presión constante), DEFENSIVE (mantiene distancia), COMBO (busca combos), SPACER (controla la distancia)
+# Puedes añadir tantos nombres como quieras.
+names:
+  AlexPvP:     { style: AGGRESSIVE, skin: alex }
+  ShadowX:     { style: SPACER,     skin: steve }
+  DarkFighter: { style: AGGRESSIVE, skin: kai }
+  NoobMaster:  { style: DEFENSIVE,  skin: steve }
+  Zenkai:      { style: COMBO,      skin: ari }
+  KillerBoy:   { style: AGGRESSIVE, skin: kai }
+  Frost:       { style: DEFENSIVE,  skin: noor }
+  ToxicPvP:    { style: COMBO,      skin: zuri }
+  DragonX:     { style: AGGRESSIVE, skin: sunny }
+  Speedy:      { style: SPACER,     skin: efe }
+  Nightmare:   { style: COMBO,      skin: makena }
+  LegendX:     { style: SPACER,     skin: steve }
+  ComboKing:   { style: COMBO,      skin: alex }
+  TryHard:     { style: AGGRESSIVE, skin: ari }
+  GhostPvP:    { style: SPACER,     skin: zuri }
+# Skins por defecto de Minecraft: steve, alex, ari, efe, kai, makena, noor, sunny, zuri.
+# También puedes poner el nombre de una cuenta real (skin: Notch) y el cliente cargará su skin.

@@ -1,0 +1,95 @@
+# ============================================================
+#  CraftWarPractice - configuración general
+# ============================================================
+match:
+  countdown: 5               # segundos de cuenta regresiva dentro de las jaulas
+  end-delay: 5               # segundos antes de volver al lobby tras terminar
+  default-max-seconds: 600   # duración máxima por defecto (0 = sin límite)
+  default-rounds: 3          # rondas de las modalidades PvP (gana el primero en ganar N rondas). 1 = sin rondas
+  round-delay: 4             # segundos entre una ronda y la siguiente
+  round-countdown: 3         # cuenta regresiva al empezar cada ronda a partir de la 2ª
+  void-offset: 30            # eliminado si cae este nº de bloques bajo el spawn
+  build-height: 12           # altura máxima de construcción sobre el spawn
+  arena-radius: 60           # radio en el que se registran bloques/entidades de una partida
+  cleanup-radius: 40         # radio desde el centro de la arena donde se limpian objetos sueltos al terminar
+  override-protection: true  # en combate se ignora la protección de otros plugins (WorldGuard, etc.)
+  web-seconds: 10            # las telarañas colocadas desaparecen solas tras estos segundos
+  sweep:                     # limpieza extra de restos sueltos al empezar/terminar (la arena siempre queda como estaba)
+    enabled: true
+    radius: 30               # bloques alrededor de los dos spawns que se revisan
+    materials: [COBWEB, FIRE, SOUL_FIRE]   # se eliminan si quedan sueltos
+    liquids: flowing         # flowing = quita agua/lava que fluye (no las fuentes) | all = también fuentes | off
+  cage:
+    radius: 1                # 1 = jaula 3x3, 2 = jaula 5x5
+    expel-seconds: 3         # al empezar el combate, quien siga dentro de su jaula/valla tras N segundos es expulsado y se cierra (0 = desactivado)
+    gate-radius: 2.5         # zona (en bloques desde el spawn) que cuenta como "dentro" cuando la arena usa vallas
+    height: 3                # altura de las paredes de la jaula (2-5)
+  allowed-commands:          # comandos permitidos dentro de una partida
+    - practice
+    - prac
+    - msg
+    - tell
+queue:
+  tick-interval-ticks: 10
+  bot-after-seconds: 20      # sin rival tras este tiempo, empieza solo contra CraftWarBot (0 = nunca)
+  skill-matching: true       # emparejar por nivel (puntos)
+  rank-range: 150            # diferencia de puntos permitida al inicio
+  rank-range-expand: 50      # se amplía este valor cada 10 s de espera
+party:
+  max-members: 8
+  invite-expire-seconds: 60
+bots:
+  provider: auto          # auto (recomendado) | mannequin | citizens | mob
+  craftwarbot-level: 3         # nivel del bot "promedio" (1-5)
+  glow: true                 # los bots brillan (contorno visible desde muy lejos y a través de bloques)
+  use-skins: true            # los bots usan skin (la definida en bots.yml)
+  allow-mob-fallback: false  # true = si no hay motor de jugador, usa un zombi (NO recomendado)
+  default-skins: true        # usa los personajes por defecto (Steve, Alex...). Si se ven rosa/negro, pon false
+  craftwarbot-skin: steve      # skin de CraftWarBot
+  heal-amount: 6.0           # vida que recupera un bot al usar una poción de curación
+stats:
+  enabled: true              # false = no se guardan estadísticas ni recompensas
+  history-size: 15
+chat:
+  format: true               # prefijo de rango y título en el chat
+ranking:
+  season-days: 30            # duración de la temporada (0 = sin fin)
+  soft-reset-factor: 0.5     # los puntos se multiplican por esto al cambiar de temporada
+  ranks:
+    - { name: Rookie,   min: 0,    color: gray }
+    - { name: Bronze,   min: 100,  color: "#cd7f32" }
+    - { name: Silver,   min: 300,  color: white }
+    - { name: Gold,     min: 600,  color: gold }
+    - { name: Diamond,  min: 1000, color: aqua }
+    - { name: Master,   min: 1500, color: light_purple }
+    - { name: Champion, min: 2100, color: red }
+    - { name: Legend,   min: 2800, color: dark_red }
+sounds:                      # nombres de sonido de Minecraft (vacío = sin sonido)
+  countdown: block.note_block.pling
+  fight: entity.ender_dragon.growl
+  victory: entity.player.levelup
+# El lobby es la arena llamada "lobby" (se crea sola si no existe; su spawn: /practice arena setspawn lobby 1).
+# Sin esa arena se usa el punto de /practice setlobby (lobby.yml).
+
+lobby:
+  teleport-on-join: true     # al entrar (y al reaparecer) los jugadores van al lobby definido con /practice setlobby
+  night-vision: true         # visión nocturna infinita para todos, siempre
+scoreboard:
+  enabled: true              # scoreboard lateral en el lobby (cada jugador puede apagarlo en Configuración personal)
+  title: "&6&lPRACTICE"
+  footer: "<yellow>→ craftwarmc.com"
+  show-numbers: false        # true = muestra los números rojos de la derecha
+hotbar:
+  enabled: true              # ítems del menú en la barra inferior (solo en la arena llamada "lobby")
+gates:                        # vallas que suben al empezar la partida (/practice gate ...)
+  raise-ticks: 30             # duración de la subida (20 ticks = 1 segundo). Más alto = más lenta
+  sound-start: block.piston.extend      # al empezar a subir (vacío = sin sonido)
+  sound-move: block.piston.extend       # mientras sube (se repite)
+  sound-end: block.piston.contract      # golpe final al llegar arriba
+
+language:
+  default: es          # idioma inicial de los jugadores nuevos (es | en). Cada jugador lo cambia en Configuración personal
+
+famous:
+  choice-enabled: true       # los jugadores con el permiso craftwarpractice.famous eligen jugar o espectear antes de que empiece la partida
+  choice-seconds: 15         # tiempo para elegir; si no responde, juega

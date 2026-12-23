@@ -1,0 +1,77 @@
+# ============================================================
+#  Recompensas. Solo progreso y cosméticos: nada afecta al combate.
+#  Las recompensas de coins/xp contra bots se multiplican por bot-multiplier[nivel].
+#  Los puntos solo cambian en partidas clasificatorias (cola 1v1 contra jugadores).
+# ============================================================
+win:
+  coins: 50
+  xp: 40
+  points: 25
+loss:
+  coins: 10
+  xp: 10
+  points: -15
+draw:
+  coins: 15
+  xp: 15
+bot-multiplier:
+  1: 0.3
+  2: 0.5
+  3: 0.8
+  4: 1.2
+  5: 2.0
+
+# Títulos: se desbloquean al cumplir "unlock" (wins, kills, best-streak, bots-defeated, played, points)
+# o se compran con monedas si tienen "price".
+titles:
+  aprendiz:
+    display: "<gray>[Aprendiz]"
+    unlock: { wins: 1 }
+  guerrero:
+    display: "<green>[Guerrero]"
+    unlock: { wins: 10 }
+  veterano:
+    display: "<gold>[Veterano]"
+    unlock: { wins: 50 }
+  leyenda:
+    display: "<dark_red><bold>[Leyenda]"
+    unlock: { wins: 200 }
+  cazabots:
+    display: "<aqua>[Cazabots]"
+    unlock: { bots-defeated: 25 }
+  imparable:
+    display: "<red>[Imparable]"
+    unlock: { best-streak: 10 }
+  asesino:
+    display: "<dark_purple>[Asesino]"
+    unlock: { kills: 100 }
+  tryhard:
+    display: "<yellow>[TryHard]"
+    unlock: { played: 100 }
+  elegido:
+    display: "<light_purple><bold>[El Elegido]"
+    price: 2000
+
+# Efectos de victoria (solo visuales). price: 0 = disponible desde el inicio.
+effects:
+  fireworks:
+    display: "<gold>Fuegos artificiales"
+    price: 0
+  flames:
+    display: "<red>Llamas"
+    price: 300
+  hearts:
+    display: "<light_purple>Corazones"
+    price: 300
+  notes:
+    display: "<green>Notas musicales"
+    price: 400
+  stars:
+    display: "<white>Estrellas"
+    price: 500
+  soul:
+    display: "<aqua>Fuego de almas"
+    price: 600
+  lightning:
+    display: "<yellow>Rayo"
+    price: 1000

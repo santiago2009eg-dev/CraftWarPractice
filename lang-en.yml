@@ -1,0 +1,318 @@
+# Diccionario español -> inglés para textos de menús, ítems, HUD, scoreboard, modalidades, etc.
+# Cada clave es un fragmento de texto en español (sin etiquetas) y su valor es la traducción.
+# Se aplican primero los fragmentos más largos. Agrega aquí tus propios textos (títulos, mapas, modalidades).
+Practicar contra bots: Practice against bots
+Click derecho para elegir modalidad.: Right click to choose a mode.
+Buscar partida: Find match
+Click derecho para entrar a la cola.: Right click to join the queue.
+Crear party: Create party
+Click derecho para crear o ver tu party.: Right click to create or view your party.
+Cosméticos y títulos: Cosmetics and titles
+Cosméticos: Cosmetics
+Click derecho para ver cosméticos y títulos.: Right click to see cosmetics and titles.
+'Estadísticas de ': 'Stats of '
+Estadísticas: Stats
+Click derecho para ver tus estadísticas.: Right click to see your stats.
+Ranking global: Global ranking
+Click derecho para ver a los mejores.: Right click to see the best players.
+Configuración personal: Personal settings
+Click derecho para abrir.: Right click to open.
+Repetir: Retry
+Salir: Leave
+Click derecho: Right click
+Volver: Back
+Elige modalidad y nivel de dificultad.: Choose a mode and difficulty level.
+Click para abrir: Click to open
+Cancelar búsqueda: Cancel search
+Saldrás de la cola.: You will leave the queue.
+Entra en la cola 1v1 contra otro jugador.: Join the 1v1 queue against another player.
+Si no hay rival, podrás jugar contra CraftWarBot.: If there is no opponent, you can play against CraftWarBot.
+Mi party: My party
+Gestiona tu party.: Manage your party.
+Practica con tus amigos.: Practice with your friends.
+Click para crear: Click to create
+Unirse a una party: Join a party
+Parties abiertas disponibles.: Open parties available.
+Modalidad PvP: PvP mode
+'Actual: ': 'Current: '
+Click para cambiar: Click to change
+Nivel de bot favorito: Favorite bot level
+Nivel de bot: Bot level
+Sonidos, títulos e invitaciones.: Sounds, titles and invitations.
+Tu progreso y rango.: Your progress and rank.
+Historial de partidas: Match history
+Tus últimas partidas.: Your latest matches.
+Los mejores jugadores.: The best players.
+'Monedas: ': 'Coins: '
+Práctica de arco: Bow practice
+Dispara al punto rojo.: Shoot the red dot.
+5 niveles de dificultad.: 5 difficulty levels.
+Cerrar: Close
+Modalidad de la party: Party mode
+Modalidad favorita: Favorite mode
+Elige una modalidad y entra en la cola.: Choose a mode and join the queue.
+Si no hay rival, jugarás contra un bot.: If there is no opponent, you will play against a bot.
+Elige modalidad y dificultad.: Choose a mode and difficulty.
+Se usará por defecto en tus partidas.: It will be used by default in your matches.
+La jugará toda tu party.: Your whole party will play it.
+Entrenamiento de técnica: Technique training
+'Partida a ': 'Match to '
+' rondas': ' rounds'
+'En cola: ': 'In queue: '
+Click para seleccionar: Click to select
+Elige el mapa: Choose the map
+Mapa aleatorio: Random map
+En mantenimiento: Under maintenance
+Libre: Free
+'Compartida: ': 'Shared: '
+' combate(s)': ' fight(s)'
+'Modalidad: ': 'Mode: '
+'Práctica de arco: dificultad': 'Bow practice: difficulty'
+Click para jugar: Click to play
+Nivel de dificultad: Difficulty level
+'Reacción: ': 'Reaction: '
+'Precisión: ': 'Accuracy: '
+Aleatorio: Random
+Un nivel al azar.: A random level.
+Nivel Novato: Novice level
+Nivel Principiante: Beginner level
+Nivel Aprendiz: Apprentice level
+Nivel Maestro: Master level
+Nivel Experto: Expert level
+Casi quietos, solo flotan. Punto grande.: Almost still, they just float. Big dot.
+Se mueven despacio de lado a lado.: They move slowly from side to side.
+De lado y arriba/abajo, a velocidad media.: Sideways and up/down, at medium speed.
+Rápidos, lejos y en 3 direcciones.: Fast, far away and in 3 directions.
+Muy rápidos, muy lejos. Punto pequeño.: Very fast, very far. Small dot.
+'Nivel ': 'Level '
+Líder: Leader
+Miembro: Member
+Click para gestionar: Click to manage
+Invitar jugador: Invite player
+Elige a quién invitar.: Choose who to invite.
+Privacidad: Privacy
+Abierta: Open
+Solo invitación: Invite only
+solo invitación: invite only
+Modalidad: Mode
+'Tamaño: ': 'Size: '
+Tamaño: Size
+'Opciones: 1v1, 2v2, 4v4': 'Options: 1v1, 2v2, 4v4'
+'Iniciar: equipos de la party': 'Start: party teams'
+Divide a los miembros en dos equipos.: Splits the members into two teams.
+'Necesita ': 'Needs '
+' miembros.': ' members.'
+Click para iniciar: Click to start
+'Iniciar: contra bots': 'Start: against bots'
+Tu party contra un equipo de bots.: Your party against a team of bots.
+Click para elegir nivel: Click to choose level
+Cerrar party: Close party
+Disuelve la party.: Disbands the party.
+Abandonar party: Leave party
+Gestionar miembro: Manage member
+Expulsar: Kick
+Saca al jugador de la party.: Removes the player from the party.
+Transferir liderazgo: Transfer leadership
+El jugador pasa a ser líder.: The player becomes the leader.
+Click para invitar: Click to invite
+Parties abiertas: Open parties
+'Party de ': 'Party of '
+'Miembros: ': 'Members: '
+Click para unirte: Click to join
+No hay parties abiertas: There are no open parties
+Resumen de combate: Combat summary
+'Partidas jugadas: ': 'Matches played: '
+'Ganadas: ': 'Wins: '
+' | Perdidas: ': ' | Losses: '
+' | Empates: ': ' | Draws: '
+'Empates: ': 'Draws: '
+'Porcentaje de victorias: ': 'Win rate: '
+'Racha actual: ': 'Current streak: '
+'mejor: ': 'best: '
+'Tiempo de combate: ': 'Combat time: '
+'Bots derrotados: ': 'Bots defeated: '
+'Dificultad máxima superada: ': 'Highest difficulty beaten: '
+'Modalidad favorita: ': 'Favorite mode: '
+'Rango: ': 'Rank: '
+Rango: Rank
+'Puntos: ': 'Points: '
+'Temporada: ': 'Season: '
+Progreso: Progress
+'XP: ': 'XP: '
+Victoria: Victory
+Derrota: Defeat
+Empate: Draw
+'Rival: ': 'Opponent: '
+'Duración: ': 'Duration: '
+'Hace ': ''
+' min': ' min ago'
+Todavía no has jugado partidas: You haven't played any matches yet
+Mejor racha: Best streak
+Viendo esta categoría.: Viewing this category.
+Click para ver: Click to view
+Cargando ranking…: Loading ranking…
+Vuelve a abrir el menú en unos segundos.: Reopen the menu in a few seconds.
+Aún no hay jugadores en el ranking: There are no players in the ranking yet
+Juega partidas para aparecer aquí.: Play matches to appear here.
+'Victorias: ': 'Wins: '
+'Kills: ': 'Kills: '
+Sonidos de partida: Match sounds
+Títulos en pantalla: On-screen titles
+Invitaciones de party: Party invitations
+'Estado: ': 'State: '
+Activado: Enabled
+Desactivado: Disabled
+'Vista previa: ': 'Preview: '
+Equipado: Equipped
+Click para equipar: Click to equip
+'Precio: ': 'Price: '
+' monedas': ' coins'
+(click para comprar): (click to buy)
+'Bloqueado: ': 'Locked: '
+Efecto visual al ganar. No afecta al combate.: Visual effect when you win. It does not affect combat.
+Quitar título: Remove title
+Quitar efecto: Remove effect
+victorias: wins
+mejor racha: best streak
+bots derrotados: bots defeated
+partidas: matches
+puntos: points
+'Restantes: ': 'Remaining: '
+'Golpes ': 'Hits '
+'Ronda ': 'Round '
+'Golpes con cooldown completo: ': 'Full-cooldown hits: '
+'Golpes conectados: ': 'Hits landed: '
+'Golpes recibidos: ': 'Hits taken: '
+'Golpes: ': 'Hits: '
+'Perfectos ': 'Perfect '
+'Máx ': 'Max '
+'Mejor ': 'Best '
+'Seguimiento ': 'Tracking '
+'Aciertos ': 'Hits '
+'Precisión ': 'Accuracy '
+'Puntos ': 'Points '
+'Bloques eliminados ': 'Blocks removed '
+Resumen de entrenamiento: Training summary
+'CPS medio: ': 'Average CPS: '
+'CPS máximo: ': 'Max CPS: '
+' de clicks)': ' of clicks)'
+'Resets de sprint: ': 'Sprint resets: '
+'Tiempo en strafe: ': 'Strafe time: '
+'Mejor combo: ': 'Best combo: '
+'Precisión de seguimiento: ': 'Tracking accuracy: '
+'Objetivos: ': 'Targets: '
+'Fallos: ': 'Misses: '
+'Bloques eliminados: ': 'Blocks removed: '
+Sin datos.: No data.
+'Nombre: ': 'Name: '
+'Partidas ganadas: ': 'Matches won: '
+'Partidas perdidas: ': 'Matches lost: '
+EMPATE: DRAW
+VICTORIA: VICTORY
+DERROTA: DEFEAT
+'Gana: ': 'Wins: '
+Buscando partida…: Searching for a match…
+(rango máximo): (max rank)
+'Servidor: ': 'Server: '
+'Motores de bots: ': 'Bot engines: '
+No hay motor de bots con apariencia de jugador. Necesitas Paper 1.21.9+ o instalar Citizens.: There is no player-like bot engine. You need Paper 1.21.9+ or Citizens installed.
+Puntería: Aim
+Combate clásico con equipamiento aleatorio.: Classic combat with random equipment.
+Espada, manzanas doradas y comida.: Sword, golden apples and food.
+Armadura de diamante, perlas y pociones: Diamond armor, pearls and potions
+de curación para rellenar la vida.: of healing to refill your health.
+Pociones de fuerza, velocidad y curación.: Strength, speed and healing potions.
+Gestiona bien tus pociones.: Manage your potions well.
+Duelo de espadas con armadura aleatoria.: Sword duel with random armor.
+Hachas de daño alto y recarga lenta.: High-damage axes with slow recharge.
+Usa el escudo para defenderte.: Use the shield to defend yourself.
+Sin regeneración natural.: No natural regeneration.
+Cura solo con manzanas doradas.: Heal only with golden apples.
+UHC con bloques, agua y lava.: UHC with blocks, water and lava.
+Solo puedes romper lo que coloques.: You can only break what you place.
+Cristales del End y obsidiana.: End crystals and obsidian.
+Tótem, perlas y telarañas. Equipo de netherita.: Totem, pearls and cobwebs. Netherite gear.
+Práctica de mazo con cargas de viento y elytras.: Mace practice with wind charges and elytra.
+Equipo de netherita; mazos, escudo y elytras irrompibles.: Netherite gear; maces, shield and unbreakable elytra.
+Gana el primero en conectar 100 golpes.: First to land 100 hits wins.
+Sin daño real, solo knockback.: No real damage, only knockback.
+Empuja a tu rival fuera de la plataforma.: Push your opponent off the platform.
+'Sin retraso de golpe: encadena combos.': 'No hit delay: chain combos.'
+Muchas manzanas doradas.: Lots of golden apples.
+'Palo con knockback: saca a tu rival de la plataforma.': 'Knockback stick: knock your opponent off the platform.'
+Practica clicks rápidos (spam-click).: Practice fast clicking (spam-click).
+Mide tu CPS medio y máximo.: Measures your average and max CPS.
+Clicks rápidos pero controlados.: Fast but controlled clicks.
+Equilibra CPS y precisión.: Balance CPS and accuracy.
+Un click por golpe, con cooldown completo.: One click per hit, with full cooldown.
+Mide tus golpes perfectos.: Measures your perfect hits.
+Mezcla de trigger y spam.: A mix of trigger and spam.
+Mide golpes perfectos y CPS.: Measures perfect hits and CPS.
+Muévete lateralmente alrededor del rival.: Move sideways around your opponent.
+Mide tu tiempo de strafe.: Measures your strafe time.
+Suelta y repite el sprint entre golpes.: Release and repeat the sprint between hits.
+Cuenta tus W-Taps.: Counts your W-Taps.
+Retrocede brevemente entre golpes.: Step back briefly between hits.
+Cuenta tus S-Taps.: Counts your S-Taps.
+Reinicia el sprint antes de cada golpe.: Reset your sprint before each hit.
+Cuenta tus resets.: Counts your resets.
+'Un bot que no responde: encadena combos.': 'A bot that doesn''t fight back: chain combos.'
+Mide tu mejor combo.: Measures your best combo.
+Sigue con la mira a un bot errático.: Follow an erratic bot with your crosshair.
+Mide tu precisión de seguimiento.: Measures your tracking accuracy.
+Dispara al punto rojo de los objetivos: Shoot the red dot of the floating
+flotantes. 5 niveles de dificultad.: targets. 5 difficulty levels.
+Quédate en tu lugar y elimina los bloques: Stay in place and remove the moving
+verdes en movimiento con doble click.: green blocks with a double click.
+Principiante: Beginner
+Novato: Novice
+Veterano: Veteran
+Profesional: Professional
+Leyenda: Legend
+Aprendiz: Apprentice
+Guerrero: Warrior
+Cazabots: Botslayer
+Imparable: Unstoppable
+Asesino: Assassin
+El Elegido: The Chosen One
+Fuegos artificiales: Fireworks
+Llamas: Flames
+Corazones: Hearts
+Notas musicales: Music notes
+Estrellas: Stars
+Fuego de almas: Soul fire
+Rayo: Lightning
+Abrir el menú principal: Open the main menu
+Practicar contra un bot: Practice against a bot
+Buscar partida 1v1: Find a 1v1 match
+Gestionar tu party: Manage your party
+Ver estadísticas: View stats
+Observar una partida: Watch a match
+Salir de la partida o la cola: Leave the match or queue
+Información de la temporada: Season information
+Terminar una partida (mod): End a match (mod)
+Ver los últimos registros (mod): View the latest logs (mod)
+Gestionar arenas (create abre una dimensión vacía): Manage arenas (create opens an empty dimension)
+Vallas que suben al iniciar: Gates that rise at start
+Asignar/quitar un mapa a una modalidad: Assign/remove a map to a mode
+Salir de la dimensión de una arena: Leave an arena's dimension
+Definir spawns: Set spawns
+Listar / teletransportarse: List / teleport
+Activar/desactivar modalidades: Enable/disable modes
+Definir el lobby: Set the lobby
+Iniciar nueva temporada: Start a new season
+Recargar configuración: Reload configuration
+sin fecha de fin: no end date
+'termina en ': 'ends in '
+' días': ' days'
+Click para cambiar / Click to change: Click to change
+Popea los tótems de tu rival y repón el tuyo.: Pop your rival's totems and replace yours.
+Espada muy suave, inventario lleno de tótems.: Very soft sword, inventory full of totems.
+'Tótems ': 'Totems '
+
+Crystal Kit Completo: Full Kit Crystal
+Cristales, anchors, obsidiana y tótems.: Crystals, anchors, obsidian and totems.
+Netherite completo, hacha, ballesta y XP.: Full netherite, axe, crossbow and XP.
+Solo Respawn Anchors y piedra luminosa.: Only Respawn Anchors and glowstone.
+Muchas manzanas doradas y encantadas.: Plenty of golden and enchanted apples.
+Golpes lentos que quitan casi toda la vida.: Slow hits that take almost all your health.
